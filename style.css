@@ -1,0 +1,387 @@
+.gradient-background {
+    background: linear-gradient(300deg, #00bfff, #ff4c68, #ef8172);
+    background-size: 180% 180%;
+    animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+hr {
+    border: dotted #eaf6f6 6px;
+    border-bottom: none;
+    width: 4%;
+    margin: 80px auto;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+#hero {
+    background-color: #0C2C55;
+    height: 70vh;
+}
+
+.navbar {
+    height: 5vh;
+    padding: 5px 10px;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(5, 226, 82, 0.02);
+    width: 50%;
+    margin: auto;
+
+}
+
+.navbar ul {
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.navbar ul li {
+
+    list-style: none;
+    font-size: 1.2rem;
+    color: white;
+    position: relative;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+.navbar ul li a::after {
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #824cff;
+    transition: 0.3s ease;
+}
+
+/* On hover, expand the line */
+.navbar ul li a:hover::after {
+    width: 100%;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+}
+
+.hero-text h1 {
+    margin-bottom: 2px;
+    color: white;
+    font-size: 20px;
+}
+
+.hero-text p {
+    color: white;
+}
+
+.hero-text h1 span {
+    font-size: 3rem;
+    color: rgb(44, 181, 181);
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.button button {
+    padding: 10px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    background-color: #824cff;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 10px;
+}
+
+.button button:hover {
+    background: linear-gradient(300deg, #00bfff, #ff4c68, #ef8172);
+    background-size: 180% 180%;
+    animation: gradient-animation 5s ease infinite;
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+#about {
+    margin-top: 30px;
+    padding: 10px 10px;
+}
+
+.section-title {
+    text-align: center;
+    color: rgb(44, 181, 181);
+    margin-bottom: 10px;
+}
+
+
+
+#about p {
+    color: white
+}
+
+.about-container {
+    margin-top: 10px;
+    gap: 1rem;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: lightgrey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    color: #0369a1;
+    font-weight: 600;
+
+}
+
+.about-container h1,
+.about-container p {
+    color: black;
+    font-size: 20px;
+}
+
+
+.intro {
+    width: 30%;
+}
+
+#project h1 {
+    color: rgb(44, 181, 181);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.container1 {
+    margin-left: 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+
+}
+
+#contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#skills h1 {
+    color: rgb(44, 181, 181);
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+#skills .logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    /* 🔑 this makes it responsive */
+    padding: 0 20px;
+}
+
+#skills .logos img {
+    height: 150px;
+    max-width: 100%;
+}
+
+#contact {
+    margin-top: 50px;
+}
+
+.contact {
+    width: 30%;
+    margin: auto;
+}
+
+#contact h1 {
+    color: rgb(44, 181, 181);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#footer {
+    margin-top: 20px;
+    background-color: #F0F0DB;
+    height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+#footer p {
+    font-size: 12px;
+    text-align: center;
+}
+
+#footer a {
+    margin: 0px 10px;
+    text-decoration: none;
+    color: rgb(44, 181, 181);
+}
+
+img {
+    max-width: 100%;
+}
+
+@media (min-width: 1200px) {
+    .container1 {
+        max-width: 1100px;
+        margin: auto;
+    }
+}
+/* Tablets */
+@media (max-width: 1024px) {
+
+    .navbar {
+        width: 80%;
+    }
+
+    .intro,
+    .contact {
+        width: 60%;
+    }
+
+    .container1 {
+        margin-left: 0;
+        padding: 0 20px;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        justify-items: center;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .navbar {
+        width: 100%;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .navbar ul li {
+        font-size: 1rem;
+    }
+
+    /* Hero section */
+    #hero {
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .hero-text {
+        height: auto;
+        padding: 40px 20px;
+
+    }
+
+    .hero-text h1 span {
+        font-size: 2.2rem;
+    }
+
+    /* About section */
+    .intro {
+        width: 80%;
+        text-align: center;
+    }
+
+    .about-container {
+        height: auto;
+    }
+
+    /* Projects */
+    .container1 {
+        grid-template-columns: 1fr;
+    }
+
+    /* Skills */
+    #skills .logos img {
+        height: 120px;
+    }
+
+    /* Contact */
+    .contact {
+        width: 80%;
+        text-align: center;
+    }
+
+    /* Footer */
+    #footer {
+        height: auto;
+        padding: 20px;
+        gap: 1rem;
+    }
+
+    #footer a {
+        margin: 5px;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 480px) {
+
+    .hero-text h1 span {
+        font-size: 1.8rem;
+    }
+
+    .button button {
+        padding: 8px 20px;
+        font-size: 0.9rem;
+    }
+
+    .profile-image {
+        width: 120px;
+        height: 120px;
+    }
+
+    #skills .logos img {
+        height: 100px;
+    }
+}
